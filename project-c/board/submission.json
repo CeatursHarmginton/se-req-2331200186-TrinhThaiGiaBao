@@ -17,7 +17,18 @@
       "color": "#d97706"
     }
   ],
-  "tickets": [],
+  "tickets": [
+    {
+      "id": "project-c-us001",
+      "title": "US001 - Student mobile ordering",
+      "description": "As a Student, I want to place a cafeteria order from my phone, so that I can reduce time spent waiting in line.\nAcceptance Criteria:\n- Pass if a student can select menu items, review the cart, and submit an order.\n- Pass if the submitted order appears with a pickup status.\n- Fail if an order can be submitted with no items.",
+      "groupId": "group-standard-work",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "High",
+      "owner": "Student"
+    }
+  ],
   "analysis": {
     "ambiguity1": "The request for students to order food on their phone while walking from class is vague because it does not define payment handling, pickup time selection, order cancellation rules, or how the cafeteria confirms that an order is ready.",
     "ambiguity2": "The marketing request to send push notifications at 11:30 AM is vague because it does not define opt-in consent, target audience, frequency limits, discount eligibility, or whether allergy/diet filters should suppress unsafe promotions.",
