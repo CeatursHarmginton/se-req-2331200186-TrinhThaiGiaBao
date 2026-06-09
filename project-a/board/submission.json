@@ -47,6 +47,16 @@
       "type": "User Story",
       "priority": "Medium",
       "owner": "Student"
+    },
+    {
+      "id": "project-a-us004",
+      "title": "US004 - Advisor prerequisite override",
+      "description": "As an Administrator/Staff advisor, I want to override a prerequisite rule for a student with special permission, so that approved exceptions can be recorded.\nAcceptance Criteria:\n- Pass if only authorized advisor accounts can create an override.\n- Pass if an override requires a reason before saving.\n- Fail if a student account can create or edit an override.",
+      "groupId": "group-standard-work",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "High",
+      "owner": "Administrator/Staff"
     }
   ],
   "analysis": {
