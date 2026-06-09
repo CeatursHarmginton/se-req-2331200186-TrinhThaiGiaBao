@@ -22,8 +22,8 @@
     "ambiguity1": "The request that the system must stop students from asking whether they can take Course B without Course A is too vague. It does not define whether the system should block enrollment, block roadmap planning, show a warning, or route an exception request to an advisor. The prerequisite source of truth and exception rules are also unspecified.",
     "ambiguity2": "The freshman request to warn about 8:00 AM classes is vague because it does not define whether 8:00 AM is the only threshold, whether students can customize the warning time, or whether the warning should block adding the class or only notify the student.",
     "conflictSolution": "Conflict: the Registrar wants live database capacity checks so full classes cannot be added, while advising wants students to plan four years ahead when future section capacity is unknown. Resolution: separate roadmap planning from term registration. For published terms, use live capacity and block full sections unless an advisor override is recorded. For future years, allow placeholder course planning without section capacity, label it as tentative, and require revalidation when the official schedule is released.",
-    "nfr1": "",
-    "nfr2": "",
-    "nfr3": ""
+    "nfr1": "Security and privacy: students must only access their own roadmap and schedule data; advisor access must be role-based.",
+    "nfr2": "Auditability: every manual prerequisite or capacity override must be logged with advisor, student, course, timestamp, and reason.",
+    "nfr3": "Data freshness and reliability: published-term course availability and prerequisite data must be synchronized with the registrar database before students finalize a roadmap."
   }
 }
