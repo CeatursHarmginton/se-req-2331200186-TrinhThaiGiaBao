@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-06-09T15:10:19Z",
+  "savedAt": "2026-06-09T15:10:20Z",
   "groups": [
     {
       "id": "group-blockers",
@@ -47,6 +47,16 @@
       "type": "User Story",
       "priority": "Medium",
       "owner": "Student"
+    },
+    {
+      "id": "project-c-us004",
+      "title": "US004 - Staff sold-out control",
+      "description": "As an Administrator/Staff cafeteria worker, I want to mark menu items as sold out instantly, so that students cannot order unavailable food.\nAcceptance Criteria:\n- Pass if marking an item sold out removes it from new orders immediately.\n- Pass if existing submitted orders remain visible for staff handling.\n- Fail if a student can submit a new order for an item after it is marked sold out.",
+      "groupId": "group-standard-work",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "High",
+      "owner": "Administrator/Staff"
     }
   ],
   "analysis": {
