@@ -57,6 +57,16 @@
       "type": "User Story",
       "priority": "High",
       "owner": "Administrator/Staff"
+    },
+    {
+      "id": "project-a-us005",
+      "title": "US005 - Student early-class alert",
+      "description": "As a Student, I want to receive a warning before adding an 8:00 AM class, so that I can choose a schedule that matches my preferences.\nAcceptance Criteria:\n- Pass if courses starting at 8:00 AM trigger a visible warning.\n- Pass if the student can choose to continue after seeing the warning.\n- Fail if the warning appears for courses that start after the configured threshold.",
+      "groupId": "group-standard-work",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "Low",
+      "owner": "Student"
     }
   ],
   "analysis": {
