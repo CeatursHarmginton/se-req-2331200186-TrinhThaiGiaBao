@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-06-09T15:10:08Z",
+  "savedAt": "2026-06-09T15:10:09Z",
   "groups": [
     {
       "id": "group-blockers",
@@ -36,6 +36,16 @@
       "status": "todo",
       "type": "User Story",
       "priority": "High",
+      "owner": "Student"
+    },
+    {
+      "id": "project-a-us003",
+      "title": "US003 - Student full-class warning",
+      "description": "As a Student, I want the system to warn me when a published class section is full, so that I do not plan around unavailable seats.\nAcceptance Criteria:\n- Pass if full published sections are clearly marked unavailable.\n- Pass if the student can still add future-year placeholder courses when capacity is unknown.\n- Fail if a full current-term section can be added as confirmed without override.",
+      "groupId": "group-standard-work",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "Medium",
       "owner": "Student"
     }
   ],
