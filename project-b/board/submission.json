@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-06-09T15:10:10Z",
+  "savedAt": "2026-06-09T15:10:11Z",
   "groups": [
     {
       "id": "group-blockers",
@@ -22,8 +22,8 @@
     "ambiguity1": "The requirement that only people with a valid .edu email can create an account is vague because it does not specify whether any .edu domain is accepted or only the university domain. It also does not define how email ownership is verified or how alumni and staff accounts are handled.",
     "ambiguity2": "The barcode scanning request is vague because it does not define the supported barcode types, what data source maps ISBNs to titles, what happens when a scan fails, or whether non-textbook items also need camera-based listing support.",
     "conflictSolution": "Conflict: Legal says the university cannot process payments, while the Student Union wants a 2% transaction fee. Resolution: the MVP must not process payments or collect a transaction fee. It should support listings, safe-zone meetup coordination, and optional external payment notes. If funding is required later, use non-transaction revenue such as sponsored listings, membership fees, or university-approved grants after legal review.",
-    "nfr1": "",
-    "nfr2": "",
-    "nfr3": ""
+    "nfr1": "Access control: account creation must require verified university email ownership and prevent non-campus users from participating.",
+    "nfr2": "Safety: physical exchanges must require selection of an approved safe exchange zone before buyer-seller chat begins.",
+    "nfr3": "Compliance: the platform must not process, hold, or route payments through university-controlled systems."
   }
 }
