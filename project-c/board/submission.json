@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-06-09T15:10:20Z",
+  "savedAt": "2026-06-09T15:10:21Z",
   "groups": [
     {
       "id": "group-blockers",
@@ -67,6 +67,36 @@
       "type": "User Story",
       "priority": "Low",
       "owner": "Student"
+    },
+    {
+      "id": "project-c-nfr-epic-1",
+      "title": "NFR Epic 1: Availability and resilience: the kitchen display must continue operati",
+      "description": "Availability and resilience: the kitchen display must continue operating offline for at least 10 minutes and sync queued updates when connectivity returns.",
+      "groupId": "group-standard-work",
+      "status": "todo",
+      "type": "Epic",
+      "priority": "Medium",
+      "owner": ""
+    },
+    {
+      "id": "project-c-nfr-epic-2",
+      "title": "NFR Epic 2: Safety and accuracy: allergen filters must consistently hide menu item",
+      "description": "Safety and accuracy: allergen filters must consistently hide menu items containing selected allergens across browsing, ordering, and promotions.",
+      "groupId": "group-standard-work",
+      "status": "todo",
+      "type": "Epic",
+      "priority": "Medium",
+      "owner": ""
+    },
+    {
+      "id": "project-c-nfr-epic-3",
+      "title": "NFR Epic 3: Performance: menu browsing, sold-out updates, and order submission mus",
+      "description": "Performance: menu browsing, sold-out updates, and order submission must respond quickly during lunch rush peak load.",
+      "groupId": "group-standard-work",
+      "status": "todo",
+      "type": "Epic",
+      "priority": "Medium",
+      "owner": ""
     }
   ],
   "analysis": {
