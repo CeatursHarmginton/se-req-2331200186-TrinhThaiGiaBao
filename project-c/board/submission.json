@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-06-09T15:10:17Z",
+  "savedAt": "2026-06-09T15:10:18Z",
   "groups": [
     {
       "id": "group-blockers",
@@ -22,8 +22,8 @@
     "ambiguity1": "The request for students to order food on their phone while walking from class is vague because it does not define payment handling, pickup time selection, order cancellation rules, or how the cafeteria confirms that an order is ready.",
     "ambiguity2": "The marketing request to send push notifications at 11:30 AM is vague because it does not define opt-in consent, target audience, frequency limits, discount eligibility, or whether allergy/diet filters should suppress unsafe promotions.",
     "conflictSolution": "Conflict: Marketing wants broad lunch discount push notifications, while allergy-sensitive students need menu filtering that avoids showing unsafe items. Resolution: require notification opt-in and personalize promotions using allergy and dietary filters. A student who selected No Peanuts must not receive promotions for peanut-containing items, and notification frequency should be capped to avoid spam.",
-    "nfr1": "",
-    "nfr2": "",
-    "nfr3": ""
+    "nfr1": "Availability and resilience: the kitchen display must continue operating offline for at least 10 minutes and sync queued updates when connectivity returns.",
+    "nfr2": "Safety and accuracy: allergen filters must consistently hide menu items containing selected allergens across browsing, ordering, and promotions.",
+    "nfr3": "Performance: menu browsing, sold-out updates, and order submission must respond quickly during lunch rush peak load."
   }
 }
