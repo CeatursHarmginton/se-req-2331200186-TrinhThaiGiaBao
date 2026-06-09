@@ -20,7 +20,7 @@
   "tickets": [],
   "analysis": {
     "ambiguity1": "The requirement that only people with a valid .edu email can create an account is vague because it does not specify whether any .edu domain is accepted or only the university domain. It also does not define how email ownership is verified or how alumni and staff accounts are handled.",
-    "ambiguity2": "",
+    "ambiguity2": "The barcode scanning request is vague because it does not define the supported barcode types, what data source maps ISBNs to titles, what happens when a scan fails, or whether non-textbook items also need camera-based listing support.",
     "conflictSolution": "",
     "nfr1": "",
     "nfr2": "",
