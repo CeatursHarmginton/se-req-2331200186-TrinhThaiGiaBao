@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-06-09T15:10:14Z",
+  "savedAt": "2026-06-09T15:10:15Z",
   "groups": [
     {
       "id": "group-blockers",
@@ -67,6 +67,36 @@
       "type": "User Story",
       "priority": "High",
       "owner": "Student"
+    },
+    {
+      "id": "project-b-nfr-epic-1",
+      "title": "NFR Epic 1: Access control: account creation must require verified university emai",
+      "description": "Access control: account creation must require verified university email ownership and prevent non-campus users from participating.",
+      "groupId": "group-standard-work",
+      "status": "todo",
+      "type": "Epic",
+      "priority": "Medium",
+      "owner": ""
+    },
+    {
+      "id": "project-b-nfr-epic-2",
+      "title": "NFR Epic 2: Safety: physical exchanges must require selection of an approved safe ",
+      "description": "Safety: physical exchanges must require selection of an approved safe exchange zone before buyer-seller chat begins.",
+      "groupId": "group-standard-work",
+      "status": "todo",
+      "type": "Epic",
+      "priority": "Medium",
+      "owner": ""
+    },
+    {
+      "id": "project-b-nfr-epic-3",
+      "title": "NFR Epic 3: Compliance: the platform must not process, hold, or route payments thr",
+      "description": "Compliance: the platform must not process, hold, or route payments through university-controlled systems.",
+      "groupId": "group-standard-work",
+      "status": "todo",
+      "type": "Epic",
+      "priority": "Medium",
+      "owner": ""
     }
   ],
   "analysis": {
