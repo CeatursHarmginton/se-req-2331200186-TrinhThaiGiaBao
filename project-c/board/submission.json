@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-06-09T15:10:18Z",
+  "savedAt": "2026-06-09T15:10:19Z",
   "groups": [
     {
       "id": "group-blockers",
@@ -22,6 +22,16 @@
       "id": "project-c-us001",
       "title": "US001 - Student mobile ordering",
       "description": "As a Student, I want to place a cafeteria order from my phone, so that I can reduce time spent waiting in line.\nAcceptance Criteria:\n- Pass if a student can select menu items, review the cart, and submit an order.\n- Pass if the submitted order appears with a pickup status.\n- Fail if an order can be submitted with no items.",
+      "groupId": "group-standard-work",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "High",
+      "owner": "Student"
+    },
+    {
+      "id": "project-c-us002",
+      "title": "US002 - Student allergen filtering",
+      "description": "As a Student with allergies, I want to filter the menu by allergens, so that unsafe items are hidden before I choose food.\nAcceptance Criteria:\n- Pass if selecting No Peanuts hides all items marked as containing peanuts.\n- Pass if the active filter remains visible while browsing.\n- Fail if a hidden allergen item can still be added from search or recommendations.",
       "groupId": "group-standard-work",
       "status": "todo",
       "type": "User Story",
