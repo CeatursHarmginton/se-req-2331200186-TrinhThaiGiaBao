@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-06-09T15:10:13Z",
+  "savedAt": "2026-06-09T15:10:14Z",
   "groups": [
     {
       "id": "group-blockers",
@@ -57,6 +57,16 @@
       "type": "User Story",
       "priority": "High",
       "owner": "Administrator/Staff"
+    },
+    {
+      "id": "project-b-us005",
+      "title": "US005 - Student safe-zone chat gate",
+      "description": "As a Student buyer, I want to select a safe exchange zone before chatting with a seller, so that every meetup starts with a safer location choice.\nAcceptance Criteria:\n- Pass if chat remains locked until a safe zone is selected.\n- Pass if both buyer and seller can see the selected zone in the chat.\n- Fail if users can exchange chat messages before choosing a safe zone.",
+      "groupId": "group-standard-work",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "High",
+      "owner": "Student"
     }
   ],
   "analysis": {
