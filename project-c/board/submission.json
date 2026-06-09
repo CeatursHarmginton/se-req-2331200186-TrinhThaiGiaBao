@@ -57,6 +57,16 @@
       "type": "User Story",
       "priority": "High",
       "owner": "Administrator/Staff"
+    },
+    {
+      "id": "project-c-us005",
+      "title": "US005 - Student lunch promotion preference",
+      "description": "As a Student, I want to opt in to lunch discount notifications, so that I only receive promotions I agreed to receive.\nAcceptance Criteria:\n- Pass if notifications are disabled until the student opts in.\n- Pass if promotions exclude items blocked by the student's allergen filters.\n- Fail if a student receives more than one daily-special notification in a day.",
+      "groupId": "group-standard-work",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "Low",
+      "owner": "Student"
     }
   ],
   "analysis": {
