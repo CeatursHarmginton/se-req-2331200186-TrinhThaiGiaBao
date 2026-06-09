@@ -27,6 +27,16 @@
       "type": "User Story",
       "priority": "High",
       "owner": "Student"
+    },
+    {
+      "id": "project-a-us002",
+      "title": "US002 - Student drag-and-drop roadmap planning",
+      "description": "As a Student, I want to drag and drop classes into semester slots, so that I can build a schedule that fits my graduation plan.\nAcceptance Criteria:\n- Pass if a student can move a course between semester slots using drag and drop.\n- Pass if the saved roadmap preserves the selected semester for each course.\n- Fail if moving one course removes unrelated courses from the roadmap.",
+      "groupId": "group-standard-work",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "High",
+      "owner": "Student"
     }
   ],
   "analysis": {
