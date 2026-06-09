@@ -1,0 +1,29 @@
+{
+  "savedAt": "2026-06-09T15:10:10Z",
+  "groups": [
+    {
+      "id": "group-blockers",
+      "name": "Blockers",
+      "color": "#2563eb"
+    },
+    {
+      "id": "group-standard-work",
+      "name": "Standard Work",
+      "color": "#059669"
+    },
+    {
+      "id": "group-minors",
+      "name": "Minors",
+      "color": "#d97706"
+    }
+  ],
+  "tickets": [],
+  "analysis": {
+    "ambiguity1": "The requirement that only people with a valid .edu email can create an account is vague because it does not specify whether any .edu domain is accepted or only the university domain. It also does not define how email ownership is verified or how alumni and staff accounts are handled.",
+    "ambiguity2": "",
+    "conflictSolution": "",
+    "nfr1": "",
+    "nfr2": "",
+    "nfr3": ""
+  }
+}
