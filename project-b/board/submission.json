@@ -17,7 +17,18 @@
       "color": "#d97706"
     }
   ],
-  "tickets": [],
+  "tickets": [
+    {
+      "id": "project-b-us001",
+      "title": "US001 - Student email verification",
+      "description": "As a Student, I want to create an account with my university email, so that the marketplace remains limited to campus members.\nAcceptance Criteria:\n- Pass if signup requires a verification link sent to an approved university email domain.\n- Pass if an unverified account cannot post, buy, or chat.\n- Fail if a non-approved email domain can complete account creation.",
+      "groupId": "group-standard-work",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "High",
+      "owner": "Student"
+    }
+  ],
   "analysis": {
     "ambiguity1": "The requirement that only people with a valid .edu email can create an account is vague because it does not specify whether any .edu domain is accepted or only the university domain. It also does not define how email ownership is verified or how alumni and staff accounts are handled.",
     "ambiguity2": "The barcode scanning request is vague because it does not define the supported barcode types, what data source maps ISBNs to titles, what happens when a scan fails, or whether non-textbook items also need camera-based listing support.",
