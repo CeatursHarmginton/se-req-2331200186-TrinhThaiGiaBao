@@ -21,7 +21,7 @@
   "analysis": {
     "ambiguity1": "The request for students to order food on their phone while walking from class is vague because it does not define payment handling, pickup time selection, order cancellation rules, or how the cafeteria confirms that an order is ready.",
     "ambiguity2": "The marketing request to send push notifications at 11:30 AM is vague because it does not define opt-in consent, target audience, frequency limits, discount eligibility, or whether allergy/diet filters should suppress unsafe promotions.",
-    "conflictSolution": "",
+    "conflictSolution": "Conflict: Marketing wants broad lunch discount push notifications, while allergy-sensitive students need menu filtering that avoids showing unsafe items. Resolution: require notification opt-in and personalize promotions using allergy and dietary filters. A student who selected No Peanuts must not receive promotions for peanut-containing items, and notification frequency should be capped to avoid spam.",
     "nfr1": "",
     "nfr2": "",
     "nfr3": ""
