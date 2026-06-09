@@ -47,6 +47,16 @@
       "type": "User Story",
       "priority": "Medium",
       "owner": "Student"
+    },
+    {
+      "id": "project-b-us004",
+      "title": "US004 - Staff safe exchange zone management",
+      "description": "As an Administrator/Staff member, I want to manage the list of approved safe exchange zones, so that meetups are routed to current campus-approved locations.\nAcceptance Criteria:\n- Pass if staff can add, edit, disable, and reorder safe exchange zones.\n- Pass if disabled zones are not available for new meetups.\n- Fail if a student can modify the official zone list.",
+      "groupId": "group-standard-work",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "High",
+      "owner": "Administrator/Staff"
     }
   ],
   "analysis": {
