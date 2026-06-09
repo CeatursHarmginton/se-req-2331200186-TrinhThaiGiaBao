@@ -67,6 +67,36 @@
       "type": "User Story",
       "priority": "Low",
       "owner": "Student"
+    },
+    {
+      "id": "project-a-nfr-epic-1",
+      "title": "NFR Epic 1: Security and privacy: students must only access their own roadmap and ",
+      "description": "Security and privacy: students must only access their own roadmap and schedule data; advisor access must be role-based.",
+      "groupId": "group-standard-work",
+      "status": "todo",
+      "type": "Epic",
+      "priority": "Medium",
+      "owner": ""
+    },
+    {
+      "id": "project-a-nfr-epic-2",
+      "title": "NFR Epic 2: Auditability: every manual prerequisite or capacity override must be l",
+      "description": "Auditability: every manual prerequisite or capacity override must be logged with advisor, student, course, timestamp, and reason.",
+      "groupId": "group-standard-work",
+      "status": "todo",
+      "type": "Epic",
+      "priority": "Medium",
+      "owner": ""
+    },
+    {
+      "id": "project-a-nfr-epic-3",
+      "title": "NFR Epic 3: Data freshness and reliability: published-term course availability and",
+      "description": "Data freshness and reliability: published-term course availability and prerequisite data must be synchronized with the registrar database before students finalize a roadmap.",
+      "groupId": "group-standard-work",
+      "status": "todo",
+      "type": "Epic",
+      "priority": "Medium",
+      "owner": ""
     }
   ],
   "analysis": {
