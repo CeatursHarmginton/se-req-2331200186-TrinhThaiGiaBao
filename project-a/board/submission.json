@@ -17,7 +17,18 @@
       "color": "#d97706"
     }
   ],
-  "tickets": [],
+  "tickets": [
+    {
+      "id": "project-a-us001",
+      "title": "US001 - Student prerequisite validation",
+      "description": "As a Student, I want the roadmap builder to check prerequisites when I add a course, so that I know whether I am eligible before planning my semester.\nAcceptance Criteria:\n- Pass if adding a course with unmet prerequisites shows the missing prerequisite courses.\n- Pass if adding a course with all prerequisites met is allowed.\n- Fail if the system allows a final roadmap with unmet prerequisites and no advisor override.",
+      "groupId": "group-standard-work",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "High",
+      "owner": "Student"
+    }
+  ],
   "analysis": {
     "ambiguity1": "The request that the system must stop students from asking whether they can take Course B without Course A is too vague. It does not define whether the system should block enrollment, block roadmap planning, show a warning, or route an exception request to an advisor. The prerequisite source of truth and exception rules are also unspecified.",
     "ambiguity2": "The freshman request to warn about 8:00 AM classes is vague because it does not define whether 8:00 AM is the only threshold, whether students can customize the warning time, or whether the warning should block adding the class or only notify the student.",
