@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-06-09T15:10:12Z",
+  "savedAt": "2026-06-09T15:10:13Z",
   "groups": [
     {
       "id": "group-blockers",
@@ -36,6 +36,16 @@
       "status": "todo",
       "type": "User Story",
       "priority": "High",
+      "owner": "Student"
+    },
+    {
+      "id": "project-b-us003",
+      "title": "US003 - Student barcode textbook entry",
+      "description": "As a Student, I want to scan a textbook barcode, so that ISBN and title details are filled in automatically.\nAcceptance Criteria:\n- Pass if scanning a valid ISBN fills ISBN and title fields.\n- Pass if the student can manually edit or enter details when scanning fails.\n- Fail if scan failure prevents the student from creating the listing.",
+      "groupId": "group-standard-work",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "Medium",
       "owner": "Student"
     }
   ],
