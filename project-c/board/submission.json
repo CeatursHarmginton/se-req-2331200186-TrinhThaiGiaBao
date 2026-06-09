@@ -37,6 +37,16 @@
       "type": "User Story",
       "priority": "High",
       "owner": "Student"
+    },
+    {
+      "id": "project-c-us003",
+      "title": "US003 - Student order status",
+      "description": "As a Student, I want to see when my order is received, being prepared, and ready, so that I know when to pick it up.\nAcceptance Criteria:\n- Pass if every submitted order shows a current status.\n- Pass if status changes on the kitchen screen update the student view.\n- Fail if a ready order is still shown as only submitted after refresh.",
+      "groupId": "group-standard-work",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "Medium",
+      "owner": "Student"
     }
   ],
   "analysis": {
